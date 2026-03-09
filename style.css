@@ -407,3 +407,6 @@ body.menu-open::before {
         padding: 12px 0;
     }
 }
+body {
+    background: red;
+}
